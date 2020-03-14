@@ -32,20 +32,20 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 ### Sensor Fault Detection
 
-I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the BH1750 doesn't work properly, HomeKit will nofify you about this problem an **Auto Mode will be turned OFF**!</br></br>
+I've added  _HomeKit Characteristic_ for detecting Light Sensor fault. If the BH1750 doesn't work properly, HomeKit will nofify you about this problem and **Auto Mode will be turned OFF**!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/XS_fault.png" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/XSx_fault.png" width="350"/> </br></br>
 
 # Automatic Mode
 
-I've added a, Auto function to close (and open) the blinds based on BH1750 sensor's Lux reading. You can enable/disable this function within the [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792) or by **Triple pressing** the Button connected to `GPIO0` and `GND`! </br>
+I've added an **Auto Mode** function to close (and open) the blinds based on BH1750 sensor's Lux reading. When it gets dark, the Blinds will close automatically, and in the morning _- when Light sensor will reach a certain Lux value -_ it will open! You can enable/disable this function within the [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792) or by **Triple pressing** the Button connected to `GPIO0` and `GND`! </br>
 
 Other thing to mention is sadly **HomeKit NOT supports custom characteristic like Auto Mode**, so you'll need 3rd party HomeKit apps (eg.: EVE) for changing this setting!</br></br>
 
 # Child Lock
 
-HomeKit provides support for Child lock for safety reason! Sadly **in Home app this Characteristic cannot be changed**, so you'll need 3rd party HomeKit apps (eg.: EVE) for changing this setting! </br>
-**When Child Lock is active Single, Double and Triple Pressing the Button will NOT work, but Long Pressing ( Reseting ) will!**
+HomeKit provides support Child Lock function for safety reason! Sadly **in Home app this Characteristic cannot be changed**, so you'll need 3rd party HomeKit apps (eg.: EVE) for changing this setting! </br>
+**When Child Lock is active Single, Double and Triple Pressing the Button will NOT work, but Long Pressing for 10sec _(Reseting)_ will!**
 
 # Button Control
 
@@ -57,7 +57,7 @@ You can also use the Button connected to `GPIO0` and `GND` to operate the blinds
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/deve.gif" width="350"/> </br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatodEveDegree.PNG" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatodEvefDegree.PNG" width="350"/> </br></br>
 
 # Reset
 
