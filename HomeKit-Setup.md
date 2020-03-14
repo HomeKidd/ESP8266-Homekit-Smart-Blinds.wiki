@@ -17,13 +17,13 @@ In your iOS device, open Home App and follow normal steps to add a new accessory
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Ifmage.PNG" width="700"/> </br></br>
 
 <br/><br/>
-Default  HomeKit code is `111-11-111`.
+Default  HomeKit code is `431-92-635`.
 <br/>
 <br/>
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-Homekit-Smart-Blinds/raw/master/images/blinds_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-Homekit-Smart-Blinds/raw/master/images/blind_qrcode.png" width="250"> <br/>
 
 <br/>
 
