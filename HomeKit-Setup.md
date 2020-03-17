@@ -63,9 +63,8 @@ You can also use the Button connected to `GPIO0` and `GND` to operate the blinds
 
 ### Resetting device to factory defaults <br/> 
 The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/>
-
  <br/><br/>
-All configured settings has been removed and device is restarting. This removes HomeKit and Wi-Fi settings, and your device will go to Access Point mode next time in order to reconfigure Wi-Fi.
+All configured settings has been removed and device is restarting. This removes HomeKit and Wi-Fi settings and **stepper endpoint settings** too, then your device will go to Access Point mode next time in order to reconfigure Wi-Fi.
 
 
 
